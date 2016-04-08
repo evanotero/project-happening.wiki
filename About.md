@@ -14,3 +14,6 @@ Evan Otero, Clinton Tak, Sinclair Jones
 
 ##High Level Use Case Diagram
 ![UseCaseDiagram](http://i.imgur.com/EaBoRdI.png)
+
+##Wireframe (First Draft)
+![Wireframe](http://i.imgur.com/gWTxskn.png)
