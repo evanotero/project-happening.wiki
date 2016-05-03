@@ -13,7 +13,7 @@ Evan Otero, Clinton Tak, Sinclair Jones
 * Events will display all relevant information when selected.
 
 ##High Level Use Case Diagram
-![UseCaseDiagram](http://imgur.com/NXcbpZa.jpg)
+![UseCaseDiagram](http://i.imgur.com/hUlnYFn.png)
 
 ##Wireframe (First Draft)
 ![Wireframe](http://i.imgur.com/gWTxskn.png)
